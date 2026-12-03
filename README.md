@@ -231,13 +231,27 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 
 
+
+
 ## Output screen shots of proteus  :
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/af5e0048-c780-4ce4-b8e6-0eb0331c9ea5" />
+
+
+
+
 
  
  
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
 <img src="https://github.com/rakeshcoder2004/EXPERIMENT--04-INTERFACING-AN16X2-LCD-DISPLAY-WITH-ARM-/assets/121490890/97051b82-07f7-4aa8-aa59-da1efae37f87" width=450 height=450>
+
+
+
+
+
+
+
+
 
  
 ## Result :
