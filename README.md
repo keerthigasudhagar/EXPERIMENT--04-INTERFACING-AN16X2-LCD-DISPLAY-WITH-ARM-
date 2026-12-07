@@ -1,6 +1,6 @@
 # EXPERIMENT--04-INTERFACING-AN16X2-LCD-DISPLAY-WITH-ARM AND DISPLAY STRING
-# Name: SANTHOSH V
-# Reg no: 212224230252
+# Name: KEERTHIKA S
+# Reg no: 212223040093
 
 ## Aim: 
 To Interface a 16X2 LCD display to ARM controller  , and simulate it in Proteus 
